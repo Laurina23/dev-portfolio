@@ -169,8 +169,8 @@ aria-hidden="true" focusable="false">
 
 <p style="margin-top:20px">
 
-<a class="lk" href="https://resume2role-ai.vercel.app/" target="_blank" rel="noopener">View Live Demo</a><br>
-<a class="lk" href="https://github.com/Laurina23/resume2role-backend" target="_blank" rel="noopener">GitHub</a>
+<a class="lk" href="https://resume2role-ai.vercel.app/" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>View Live Demo</a><br>
+<a class="lk" href="https://github.com/Laurina23/resume2role-backend" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>GitHub</a>
 </p>
 </div>
 
@@ -234,7 +234,7 @@ aria-hidden="true" focusable="false">
 <p class="m">AWS, Terraform, GitHub Actions, Docker, Kubernetes, Trivy, Kubeseal</p>
 
 <p style="margin-top:20px">
-<a class="lk" href="https://drive.google.com/file/d/1S98BIIkmrx3vWdPp98_2KGr4ELqzlU8r/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Project Documentation</a>
+<a class="lk" href="https://drive.google.com/file/d/1S98BIIkmrx3vWdPp98_2KGr4ELqzlU8r/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>View Project Documentation</a>
 </p>
 </div>
 
@@ -270,7 +270,7 @@ height="925">
 <p class="m">Kotlin, Jetpack Compose, MVVM, Firebase Firestore, Firebase Storage, Firebase Authentication</p>
 
 <p>
-<a class="lk" href="https://github.com/alokrajcse/OrbitX/tree/master" target="_blank" rel="noopener">GitHub</a>
+<a class="lk" href="https://github.com/alokrajcse/OrbitX/tree/master" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>GitHub</a>
 </p>
 </div>
 </article>
@@ -388,14 +388,10 @@ height="925">
 <span class="m u">Certifications</span>
 <ul class="ctr" style="margin-top:12px">
 <li>
-<a class="lk" href="https://drive.google.com/file/d/1NbEDZc2VaCvAv8uTBiF7sw2bA1kb3Jur/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-Android Industrial Training Certification
-</a>
+<a class="lk" href="https://drive.google.com/file/d/1NbEDZc2VaCvAv8uTBiF7sw2bA1kb3Jur/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>Android Industrial Training Certification</a>
 </li>
 <li>
-<a class="lk" href="https://drive.google.com/file/d/1DPma3Bi3vabO4UsNo_5H2jMqHBYLYeIz/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
-DevOps Industrial Training Certification
-</a>
+<a class="lk" href="https://drive.google.com/file/d/1DPma3Bi3vabO4UsNo_5H2jMqHBYLYeIz/view?usp=drive_link" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>DevOps Industrial Training Certification</a>
 </li>
 </ul>
 </div>
@@ -411,7 +407,7 @@ DevOps Industrial Training Certification
 
 <div class="rv">
 <p class="bl">There is more to building than writing code. Outside of engineering I have a soft spot for literature, art and psychology. Books offer new perspectives, psychology offers plenty to ponder, and writing gives me a way to make sense of the thoughts that stay with me. You can read a few of my pieces on Medium.</p>
-<a class="lk" href="https://medium.com/@laurinapatnaik20_77284" target="_blank" rel="noopener">Medium</a>
+<a class="lk" href="https://medium.com/@laurinapatnaik20_77284" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:6px"><path d="M7 17 17 7M7 7h10v10"/></svg>Medium</a>
 </div>
 
 </div>
@@ -481,18 +477,18 @@ Have an interesting problem? Let’s build something.
 
 <div class="rows">
 <div>
-    <span class="m u">GitHub</span>
-    <a class="lk" href="https://github.com/Laurina23" target="_blank" rel="noopener">github.com/Laurina23</a>
+<span class="m u">GitHub</span>
+<a class="lk" href="https://github.com/Laurina23" target="_blank" rel="noopener">github.com/Laurina23</a>
 </div>
 
 <div>
-    <span class="m u">LinkedIn</span>
-    <a class="lk" href="https://www.linkedin.com/in/laurinapatnaik/" target="_blank" rel="noopener">linkedin.com/in/laurinapatnaik</a>
+<span class="m u">LinkedIn</span>
+<a class="lk" href="https://www.linkedin.com/in/laurinapatnaik/" target="_blank" rel="noopener">linkedin.com/in/laurinapatnaik</a>
 </div>
 
 <div>
-    <span class="m u">Resume</span>
-    <a class="lk" href="https://drive.google.com/file/d/1OPBGRKOk8BU-4imQFO3VueAgatMX8HKJ/view?usp=sharing" target="_blank" rel="noopener">View Resume (PDF)</a>
+<span class="m u">Resume</span>
+<a class="lk" href="https://drive.google.com/file/d/1OPBGRKOk8BU-4imQFO3VueAgatMX8HKJ/view?usp=sharing" target="_blank" rel="noopener">View Resume (PDF)</a>
 </div></div>
 
 </div>
