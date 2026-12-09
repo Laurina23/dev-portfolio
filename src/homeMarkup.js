@@ -102,7 +102,7 @@ I build backend systems and SaaS products, from application logic to cloud deplo
 <div class="w two">
 
 <div class="about-heading rv">
-<h2 class="s">About me</h2>
+<h2 class="s">A little about me</h2>
 </div>
 
 <div class="about-content rv">
