@@ -168,6 +168,8 @@ aria-hidden="true" focusable="false">
 <p class="m">Java, Spring Boot, Spring Security, JWT, React, TypeScript, MongoDB, Gemini API, WebRTC, Web Speech API</p>
 
 <p style="margin-top:20px">
+
+<a class="lk" href="https://resume2role-ai.vercel.app/" target="_blank" rel="noopener">View Live Demo</a><br>
 <a class="lk" href="https://github.com/Laurina23/resume2role-backend" target="_blank" rel="noopener">GitHub</a>
 </p>
 </div>
@@ -327,7 +329,7 @@ height="925">
 <div class="nd">
 <h3>Databases</h3>
 <ul class="tc">
-<li>MongoDB</li><li>MySQL</li><li>Firebase</li>
+<li>MongoDB</li><li>MySQL</li><li>Oracle database</li>
 </ul>
 </div>
 </div>
@@ -490,7 +492,7 @@ Have an interesting problem? Let’s build something.
 
 <div>
     <span class="m u">Resume</span>
-    <a class="lk" href="https://drive.google.com/file/d/1-IJXDzswpsLth0uqmLEM4Qlu5DK-_Puj/view?usp=drive_link" target="_blank" rel="noopener">View Resume (PDF)</a>
+    <a class="lk" href="https://drive.google.com/file/d/1OPBGRKOk8BU-4imQFO3VueAgatMX8HKJ/view?usp=sharing" target="_blank" rel="noopener">View Resume (PDF)</a>
 </div></div>
 
 </div>
