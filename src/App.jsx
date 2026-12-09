@@ -122,7 +122,7 @@ export default function App() {
   useEffect(() => {
     document.title = projectKey
       ? `${projects[projectKey].t} — Laurina Patnaik`
-      : "Laurina Patnaik — Software Engineer";
+      : "Laurina Patnaik | Portfolio";
     window.scrollTo(0, 0);
   }, [projectKey]);
 
