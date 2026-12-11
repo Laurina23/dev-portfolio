@@ -64,7 +64,10 @@ const homeMarkup = String.raw`<header><div class="w"><nav aria-label="Primary">
 
 
 <div class="btns">
-<a class="btn f" href="#work">Browse my work</a>
+  <a class="btn f browse-work-btn" href="#work">
+    Browse my work
+    <span aria-hidden="true">↗</span>
+  </a>
 </div>
 
 <!-- STRUCTURED HERO METADATA -->
