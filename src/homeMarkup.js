@@ -452,7 +452,7 @@ height="925">
 
 <div class="w">
 
-<h2 class="s">Get in Touch</h2>
+<h2 class="s">Let's Connect</h2>
 
 <p style="max-width:46ch;margin:-20px 0 36px;color:var(--tx);font-size:19px">
 Have an interesting problem? Let’s build something.
