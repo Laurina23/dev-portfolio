@@ -1,9 +1,9 @@
 
 const homeMarkup = String.raw`<header><div class="w"><nav aria-label="Primary">
-<a class="brand" href="#top">Laurina Patnaik</a>
+<a class="brand" href="#top">Devfolio</a>
 <ul id="nl">
 <li><a href="#about">About</a></li>
-<li><a href="#work">Selected Work</a></li>
+<li><a href="#work">Featured Work</a></li>
 <li><a href="#expertise">Technical Stack</a></li>
 <li><a href="#contact">Contact</a></li>
 <li><button class="ib" id="theme" aria-label="Switch between light and dark theme">Light / Dark</button></li>
@@ -20,10 +20,48 @@ const homeMarkup = String.raw`<header><div class="w"><nav aria-label="Primary">
 
 <div class="hl">
 <h1 class="s">Laurina Patnaik</h1>
+<div class="profile-console" aria-label="Developing backend services. Working with data, APIs and application architecture. Implementing cloud infrastructure and deployment workflows.">
+  <div class="console-heading">
+  <div class="console-controls" aria-hidden="true">
+    <span class="console-dot close"></span>
+    <span class="console-dot minimize"></span>
+    <span class="console-dot expand"></span>
+  </div>
 
-<p class="intro">
-I build backend systems and SaaS products, from application logic to cloud deployment.
-</p>
+  <div class="console-title">
+    <span class="console-icon">⌘</span>
+    <span>profile — zsh</span>
+  </div>
+
+  <span class="console-spacer"></span>
+</div>
+
+  <div class="console-lines" aria-hidden="true">
+    <div class="console-line">
+      <span class="console-prompt">›</span>
+      <span class="console-text" data-text="Developing backend services"></span>
+      <span class="console-cursor"></span>
+    </div>
+
+    <div class="console-line">
+      <span class="console-prompt">›</span>
+      <span class="console-text" data-text="Working with data, APIs and application architecture"></span>
+      <span class="console-cursor"></span>
+    </div>
+
+    <div class="console-line">
+      <span class="console-prompt">›</span>
+      <span class="console-text" data-text="Implementing cloud infrastructure and deployment workflows"></span>
+      <span class="console-cursor"></span>
+    </div>
+    <div class="console-line">
+      <span class="console-prompt">›</span>
+      <span class="console-text" data-text="Creating end-to-end product experiences"></span>
+      <span class="console-cursor"></span>
+    </div>
+  </div>
+</div>
+
 
 <div class="btns">
 <a class="btn f" href="#work">Browse my work</a>
@@ -91,61 +129,6 @@ I build backend systems and SaaS products, from application logic to cloud deplo
 <path d="M-80 662C220 542 420 762 700 642S1100 542 1280 622"/>
 <path d="M-80 684C220 564 420 784 700 664S1100 564 1280 644"/>
 <path d="M-80 706C220 586 420 806 700 686S1100 586 1280 666"/>
-</g>
-</svg>
-</div>
-
-<!-- ABOUT SECTION -->
-<div class="grp about-grp">
-
-<section id="about">
-<div class="w two">
-
-<div class="about-heading rv">
-<h2 class="s">A little about me</h2>
-</div>
-
-<div class="about-content rv">
-<p>
-I have worked across different stages of software development, from building application logic and handling data to deployment and infrastructure automation. My primary focus is backend engineering, with a keen interest in SaaS products and the systems that power them. I'm particularly interested in understanding how software products are designed, built and scaled.
-</p>
-</div>
-
-</div>
-</section>
-
-<!-- ABOUT SVG TEXTURE -->
-<svg class="bgl about-bg" viewBox="0 0 1200 650"
-preserveAspectRatio="xMidYMid slice"
-aria-hidden="true" focusable="false">
-
-<defs>
-<pattern id="about-grid" width="48" height="48" patternUnits="userSpaceOnUse">
-<path d="M48 0H0V48" fill="none"/>
-</pattern>
-</defs>
-
-<rect width="1200" height="650" fill="url(#about-grid)" stroke="none" class="gr"/>
-
-<g fill="none" stroke="currentColor" stroke-width=".8">
-
-<circle cx="1250" cy="-80" r="180"/>
-<circle cx="1250" cy="-80" r="225"/>
-<circle cx="1250" cy="-80" r="270"/>
-<circle cx="1250" cy="-80" r="315"/>
-<circle cx="1250" cy="-80" r="360"/>
-<circle cx="1250" cy="-80" r="405"/>
-
-<circle cx="-80" cy="700" r="180"/>
-<circle cx="-80" cy="700" r="225"/>
-<circle cx="-80" cy="700" r="270"/>
-<circle cx="-80" cy="700" r="315"/>
-<circle cx="-80" cy="700" r="360"/>
-
-<path d="M-80 480 C220 360 420 580 700 460 S1100 360 1280 440"/>
-<path d="M-80 505 C220 385 420 605 700 485 S1100 385 1280 465"/>
-<path d="M-80 530 C220 410 420 630 700 510 S1100 410 1280 490"/>
-
 </g>
 </svg>
 </div>
@@ -265,7 +248,7 @@ height="925">
 <div class="p">
 <h3 class="s">OrbitX</h3>
 
-<p>An Android social media app with image sharing, personalized feeds, search and real-time messaging.</p>
+<p>An Android social media application where users can share images, explore personalized content feeds, discover posts through search, and connect through real-time messaging.</p>
 
 <p class="m">Kotlin, Jetpack Compose, MVVM, Firebase Firestore, Firebase Storage, Firebase Authentication</p>
 
@@ -357,7 +340,7 @@ height="925">
 <div class="nd">
 <h3>Programming Languages</h3>
 <ul class="tc">
-<li>Java</li><li>JavaScript</li><li>TypeScript</li><li>Kotlin</li>
+<li>Java</li><li>JavaScript</li><li>Kotlin</li>
 </ul>
 </div>
 </div>

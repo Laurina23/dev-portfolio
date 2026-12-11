@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from "react";
 import homeMarkup from "./homeMarkup";
 import footerMarkup from "./footerMarkup";
@@ -62,6 +63,7 @@ function CaseStudy({ projectKey, onBack }) {
   const project = projects[projectKey];
   const keys = Object.keys(projects);
   const nextKey = keys[(keys.indexOf(projectKey) + 1) % keys.length];
+
   const gallery = projectKey === "orbitx"
     ? `<div class="pgm"><img src="/images/orbitx.jpg" alt="OrbitX home feed screen" width="480" height="925">${placeholder("add screenshot")}${placeholder("add screenshot")}</div>`
     : `<div class="pg">${placeholder(project.ph[0])}${placeholder(project.ph[1])}</div>`;
@@ -77,22 +79,35 @@ function CaseStudy({ projectKey, onBack }) {
           <div>Duration<b>To be added</b></div>
         </div>
       </div>
+
       <div className="cs">
         <h2 className="s">Overview</h2>
         <p>{project.d}</p>
       </div>
+
       <div className="case-gallery" dangerouslySetInnerHTML={{ __html: gallery }} />
+
       <div className="cs">
         <h2 className="s">Implementation</h2>
-        <ol>{project.im.map((item, index) => <li key={index}>{item}</li>)}</ol>
+        <ol>
+          {project.im.map((item, index) => (
+            <li key={index}>{item}</li>
+          ))}
+        </ol>
       </div>
+
       <div className="cs">
         <h2 className="s">Technology</h2>
         <p>{project.st}</p>
       </div>
+
       {projectKey !== "orbitx" && (
-        <div className="case-gallery" dangerouslySetInnerHTML={{ __html: placeholder(project.ph[2]) }} />
+        <div
+          className="case-gallery"
+          dangerouslySetInnerHTML={{ __html: placeholder(project.ph[2]) }}
+        />
       )}
+
       <div className="cs">
         <h2 className="s">Source</h2>
         <p>
@@ -101,6 +116,7 @@ function CaseStudy({ projectKey, onBack }) {
             : <span className="m">Repository link to be added</span>}
         </p>
       </div>
+
       <a className="nx" href={`#${nextKey}`}>
         <span className="m u">Next project</span>
         <span className="s">{projects[nextKey].t}</span>
@@ -115,7 +131,9 @@ export default function App() {
 
   useEffect(() => {
     const handleHashChange = () => setHash(window.location.hash.slice(1));
+
     window.addEventListener("hashchange", handleHashChange);
+
     return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);
 
@@ -123,6 +141,7 @@ export default function App() {
     document.title = projectKey
       ? `${projects[projectKey].t} — Laurina Patnaik`
       : "Laurina Patnaik | Portfolio";
+
     window.scrollTo(0, 0);
   }, [projectKey]);
 
@@ -133,16 +152,22 @@ export default function App() {
     const themeButton = document.getElementById("theme");
 
     const savedTheme = localStorage.getItem("theme");
-    if (savedTheme) root.setAttribute("data-theme", savedTheme);
+
+    if (savedTheme) {
+      root.setAttribute("data-theme", savedTheme);
+    }
 
     const toggleMenu = () => {
       const isOpen = navList?.classList.toggle("open");
       menu?.setAttribute("aria-expanded", String(Boolean(isOpen)));
     };
+
     const toggleTheme = () => {
       const current = root.getAttribute("data-theme") ||
         (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+
       const next = current === "dark" ? "light" : "dark";
+
       root.setAttribute("data-theme", next);
       localStorage.setItem("theme", next);
     };
@@ -166,21 +191,67 @@ export default function App() {
       else element.classList.add("on");
     });
 
+    // HERO CONSOLE TYPEWRITER
+    const consoleLines = document.querySelectorAll(".console-line");
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    let typingTimeout;
+
+    if (reducedMotion) {
+      consoleLines.forEach((line) => {
+        const text = line.querySelector(".console-text");
+        text.textContent = text.dataset.text;
+      });
+    } else {
+      let lineIndex = 0;
+      let charIndex = 0;
+
+      const typeNext = () => {
+        if (lineIndex >= consoleLines.length) return;
+
+        const currentLine = consoleLines[lineIndex];
+        const text = currentLine.querySelector(".console-text");
+        const content = text.dataset.text;
+
+        currentLine.classList.add("typing");
+
+        if (charIndex < content.length) {
+          text.textContent += content.charAt(charIndex);
+          charIndex++;
+
+          typingTimeout = setTimeout(typeNext, 60);
+        } else {
+          currentLine.classList.remove("typing");
+          lineIndex++;
+          charIndex = 0;
+
+          typingTimeout = setTimeout(typeNext, 600);
+        }
+      };
+
+      typingTimeout = setTimeout(typeNext, 700);
+    }
+
     return () => {
       menu?.removeEventListener("click", toggleMenu);
       themeButton?.removeEventListener("click", toggleTheme);
       observer?.disconnect();
+      clearTimeout(typingTimeout);
     };
   }, [projectKey]);
 
   return (
     <div className={projectKey ? "case-on" : ""}>
       <div id="home" dangerouslySetInnerHTML={{ __html: homeMarkup }} />
+
       {projectKey && (
         <main id="case">
           <CaseStudy projectKey={projectKey} />
         </main>
       )}
+
       <div dangerouslySetInnerHTML={{ __html: footerMarkup }} />
     </div>
   );
