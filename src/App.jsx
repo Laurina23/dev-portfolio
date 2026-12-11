@@ -153,9 +153,8 @@ export default function App() {
 
     const savedTheme = localStorage.getItem("theme");
 
-    if (savedTheme) {
-      root.setAttribute("data-theme", savedTheme);
-    }
+    // Dark mode by default; respect the user's saved choice.
+    root.setAttribute("data-theme", savedTheme || "dark");
 
     const toggleMenu = () => {
       const isOpen = navList?.classList.toggle("open");
