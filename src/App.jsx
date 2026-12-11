@@ -234,11 +234,69 @@ export default function App() {
       typingTimeout = setTimeout(typeNext, 700);
     }
 
+    // RESUME2ROLE — CONTINUOUS MARQUEE CAROUSEL
+    const carousel = document.querySelector(".r2r-carousel");
+
+    const originalSlides = carousel
+      ? Array.from(carousel.querySelectorAll(".r2r-slide"))
+      : [];
+
+    let track = null;
+
+    if (carousel && originalSlides.length > 1 && !reducedMotion) {
+      const firstSlide = originalSlides[0];
+      const originalParent = firstSlide.parentNode;
+      const lastSlide = originalSlides[originalSlides.length - 1];
+      const originalNextSibling = lastSlide.nextSibling;
+
+      track = document.createElement("div");
+      track.className = "r2r-track";
+
+      const firstGroup = document.createElement("div");
+      firstGroup.className = "r2r-group";
+
+      const secondGroup = document.createElement("div");
+      secondGroup.className = "r2r-group";
+      secondGroup.setAttribute("aria-hidden", "true");
+
+      originalSlides.forEach((slide) => {
+        firstGroup.appendChild(slide);
+      });
+
+      originalSlides.forEach((slide) => {
+        const clone = slide.cloneNode(true);
+
+        clone.removeAttribute("id");
+        clone.classList.add("r2r-clone");
+
+        clone.querySelectorAll("[id]").forEach((element) => {
+          element.removeAttribute("id");
+        });
+
+        secondGroup.appendChild(clone);
+      });
+
+      track.append(firstGroup, secondGroup);
+      originalParent.insertBefore(track, originalNextSibling);
+      
+      const restoreSlides = () => {
+        originalSlides.forEach((slide) => {
+          originalParent.insertBefore(slide, track);
+        });
+
+        track.remove();
+      };
+
+      track._restoreSlides = restoreSlides;
+    }
+
     return () => {
       menu?.removeEventListener("click", toggleMenu);
       themeButton?.removeEventListener("click", toggleTheme);
       observer?.disconnect();
       clearTimeout(typingTimeout);
+
+      track?._restoreSlides?.();
     };
   }, [projectKey]);
 
