@@ -1516,11 +1516,6 @@ footer > .bgl {
     animation: none;
   }
 }
-
-/* ==================================================
-   HERO CONSOLE — MACOS TITLE BAR OVERRIDE
-================================================== */
-
 .profile-console {
   padding: 0 0 18px;
   border-radius: 7px;
@@ -1851,4 +1846,250 @@ footer > .bgl {
 }
 #foundation .ed .ctr li {
     border-bottom: none;
+}
+#work .feat .r2r-carousel {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    margin-top: 8px;
+    padding: 4px 0 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: thin;
+    scrollbar-color: var(--fg) transparent;
+}
+
+#work .feat .r2r-slide {
+    flex: 0 0 72%;
+    max-width: 620px;
+    min-width: 0;
+    margin: 0;
+    scroll-snap-align: start;
+    scroll-margin-left: 2px;
+}
+
+#work .feat .r2r-slide .ph {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+#work .feat .r2r-slide .ph img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+#work .feat .r2r-slide figcaption {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#work .feat .r2r-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 14px;
+    margin-top: 12px;
+    font-family: inherit;
+    font-size: 12px;
+    color: var(--tx);
+}
+
+#work .feat .r2r-controls a {
+    color: var(--fg);
+    text-decoration: none;
+    font-size: 18px;
+    transition: opacity .2s;
+}
+
+#work .feat .r2r-controls a:hover {
+    opacity: .55;
+}
+
+@media (max-width: 700px) {
+    #work .feat .r2r-slide {
+        flex-basis: 88%;
+    }
+}
+
+/* RESUME2ROLE — CONTINUOUS MARQUEE */
+
+#work .feat .r2r-carousel {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+    padding: 4px 0 16px;
+}
+
+#work .feat .r2r-track {
+    display: flex;
+    width: max-content;
+    animation: r2r-marquee 32s linear infinite;
+    will-change: transform;
+}
+
+#work .feat .r2r-group {
+    display: flex;
+    flex: none;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+#work .feat .r2r-slide {
+    flex: 0 0 min(72vw, 900px);
+    width: min(72vw, 900px);
+    min-width: 0;
+    margin: 0;
+}
+
+#work .feat .r2r-slide .ph {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 460px;
+    min-height: 0;
+    padding: 0;
+    border: none;
+    border-radius: 6px;
+    overflow: hidden;
+    background: transparent;
+}
+
+#work .feat .r2r-slide .ph img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border: none;
+    border-radius: 6px;
+}
+
+#work .feat .r2r-slide figcaption {
+    margin-top: 11px;
+    font-size: 13px;
+}
+
+@keyframes r2r-marquee {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+    to {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+@media (max-width: 700px) {
+    #work .feat .r2r-group {
+        gap: 6px;
+    }
+
+    #work .feat .r2r-slide {
+        flex-basis: 88vw;
+        width: 88vw;
+    }
+
+    #work .feat .r2r-track {
+        animation-duration: 26s;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #work .feat .r2r-track {
+        animation: none;
+    }
+}
+#work .feat .r2r-controls {
+    display: none !important;
+}
+#work .feat .r2r-slide {
+    flex-basis: min(76vw, 960px);
+    width: min(76vw, 960px);
+}
+
+@media (max-width: 700px) {
+    #work .feat .r2r-slide {
+        flex-basis: 88vw;
+        width: 88vw;
+    }
+}
+#work .feat .r2r-slide figcaption {
+    text-align: center !important;
+    width: 100%;
+}
+#work .feat .r2r-slide figcaption {
+    list-style: none;
+}
+#work .feat .r2r-slide .ph,
+#work .feat .r2r-slide .ph img {
+    border-radius: 9px;
+}
+
+#work .feat .r2r-group {
+    display: flex;
+    flex: none;
+    align-items: flex-start;
+    gap: 8px;
+    padding-right: 8px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+    #work .feat .r2r-group {
+        gap: 6px;
+        padding-right: 6px;
+    }
+}
+
+#work .feat .r2r-slide {
+    flex-basis: 78vw;
+    width: 78vw;
+    max-width: 980px;
+}
+
+@media (max-width: 700px) {
+    #work .feat .r2r-slide {
+        flex-basis: 92vw;
+        width: 92vw;
+    }
+}
+#work .feat .r2r-track {
+    gap: 6px;
+}
+
+#work .feat .r2r-group {
+    gap: 6px;
+}
+
+@media (max-width: 700px) {
+    #work .feat .r2r-track,
+    #work .feat .r2r-group {
+        gap: 4px;
+    }
+}
+#work .feat .r2r-group {
+    gap: 15px !important;
+    padding: 0 !important;
+}
+
+#work .feat .r2r-slide {
+    margin: 0 !important;
+}
+
+#work .feat .r2r-slide .ph {
+    height: auto !important;
+    aspect-ratio: auto !important;
+}
+
+#work .feat .r2r-slide .ph img {
+    width: 100%;
+    height: auto !important;
+    object-fit: contain;
+    display: block;
 }

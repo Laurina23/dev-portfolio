@@ -170,35 +170,54 @@ const homeMarkup = String.raw`<header><div class="w"><nav aria-label="Primary">
 
 </div>
 
-<!-- RESUME2ROLE SCREENSHOTS: 2 x 2 GRID -->
-<div class="gal">
+<!-- RESUME2ROLE SCREENSHOT CAROUSEL -->
+<div class="r2r-carousel">
 
-<figure class="project-shot">
+<figure class="r2r-slide" id="r2r-slide-1">
 <div class="ph">
 <img src="/images/landing.jpg" alt="Resume2Role landing page" />
 </div>
-<figcaption>01 / Landing Page</figcaption>
+<figcaption>Landing Page</figcaption>
+<div class="r2r-controls">
+<span>01 / 04</span>
+<a href="#r2r-slide-2" aria-label="Next screenshot">→</a>
+</div>
 </figure>
 
-<figure class="project-shot">
+<figure class="r2r-slide" id="r2r-slide-2">
 <div class="ph">
 <img src="/images/dashboard.jpg" alt="Resume2Role candidate dashboard" />
 </div>
-<figcaption>02 / Candidate Dashboard</figcaption>
+<figcaption>Candidate Dashboard</figcaption>
+<div class="r2r-controls">
+<a href="#r2r-slide-1" aria-label="Previous screenshot">←</a>
+<span>02 / 04</span>
+<a href="#r2r-slide-3" aria-label="Next screenshot">→</a>
+</div>
 </figure>
 
-<figure class="project-shot">
+<figure class="r2r-slide" id="r2r-slide-3">
 <div class="ph">
 <img src="/images/interviewSetup.jpg" alt="Resume2Role interview setup screen" />
 </div>
-<figcaption>03 / Interview Setup</figcaption>
+<figcaption>Interview Setup</figcaption>
+<div class="r2r-controls">
+<a href="#r2r-slide-2" aria-label="Previous screenshot">←</a>
+<span>03 / 04</span>
+<a href="#r2r-slide-4" aria-label="Next screenshot">→</a>
+</div>
 </figure>
 
-<figure class="project-shot">
+<figure class="r2r-slide" id="r2r-slide-4">
 <div class="ph">
 <img src="/images/eval.jpg" alt="Resume2Role AI interview evaluation report" />
 </div>
-<figcaption>04 / AI Evaluation Report</figcaption>
+<figcaption>AI Evaluation Report</figcaption>
+<div class="r2r-controls">
+<a href="#r2r-slide-3" aria-label="Previous screenshot">←</a>
+<span>04 / 04</span>
+<a href="#r2r-slide-1" aria-label="Back to first screenshot">↻</a>
+</div>
 </figure>
 
 </div>
