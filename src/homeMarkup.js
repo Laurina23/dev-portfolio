@@ -1,4 +1,3 @@
-
 const homeMarkup = String.raw`<header><div class="w"><nav aria-label="Primary">
 <a class="brand" href="#top">Devfolio</a>
 <ul id="nl">
@@ -21,69 +20,68 @@ const homeMarkup = String.raw`<header><div class="w"><nav aria-label="Primary">
 <div class="hl">
 <h1 class="s">Laurina Patnaik</h1>
 <div class="profile-console" aria-label="Developing backend services. Working with data, APIs and application architecture. Implementing cloud infrastructure and deployment workflows.">
-  <div class="console-heading">
-  <div class="console-controls" aria-hidden="true">
-    <span class="console-dot close"></span>
-    <span class="console-dot minimize"></span>
-    <span class="console-dot expand"></span>
-  </div>
-
-  <div class="console-title">
-    <span class="console-icon">⌘</span>
-    <span>profile — zsh</span>
-  </div>
-
-  <span class="console-spacer"></span>
+<div class="console-heading">
+<div class="console-controls" aria-hidden="true">
+<span class="console-dot close"></span>
+<span class="console-dot minimize"></span>
+<span class="console-dot expand"></span>
 </div>
 
-  <div class="console-lines" aria-hidden="true">
-    <div class="console-line">
-      <span class="console-prompt">›</span>
-      <span class="console-text" data-text="Developing backend services"></span>
-      <span class="console-cursor"></span>
-    </div>
-
-    <div class="console-line">
-      <span class="console-prompt">›</span>
-      <span class="console-text" data-text="Working with data, APIs and application architecture"></span>
-      <span class="console-cursor"></span>
-    </div>
-
-    <div class="console-line">
-      <span class="console-prompt">›</span>
-      <span class="console-text" data-text="Implementing cloud infrastructure and deployment workflows"></span>
-      <span class="console-cursor"></span>
-    </div>
-    <div class="console-line">
-      <span class="console-prompt">›</span>
-      <span class="console-text" data-text="Creating end-to-end product experiences"></span>
-      <span class="console-cursor"></span>
-    </div>
-  </div>
+<div class="console-title">
+<span class="console-icon">⌘</span>
+<span>profile — zsh</span>
 </div>
 
+<span class="console-spacer"></span>
+</div>
+
+<div class="console-lines" aria-hidden="true">
+<div class="console-line">
+<span class="console-prompt">›</span>
+<span class="console-text" data-text="Developing backend services"></span>
+<span class="console-cursor"></span>
+</div>
+
+<div class="console-line">
+<span class="console-prompt">›</span>
+<span class="console-text" data-text="Working with data, APIs and application architecture"></span>
+<span class="console-cursor"></span>
+</div>
+
+<div class="console-line">
+<span class="console-prompt">›</span>
+<span class="console-text" data-text="Implementing cloud infrastructure and deployment workflows"></span>
+<span class="console-cursor"></span>
+</div>
+<div class="console-line">
+<span class="console-prompt">›</span>
+<span class="console-text" data-text="Creating end-to-end product experiences"></span>
+<span class="console-cursor"></span>
+</div>
+</div>
+</div>
 
 <div class="btns">
-  <a class="btn f browse-work-btn" href="#work">
-    Browse my work
-    <span aria-hidden="true">↗</span>
-  </a>
+<a class="btn f browse-work-btn" href="#work">
+Browse my work
+<span aria-hidden="true">↗</span>
+</a>
 </div>
 
 <!-- STRUCTURED HERO METADATA -->
 <div class="hm m u" style="display:grid;gap:14px;margin-top:30px;">
-  <div style="display:flex;flex-wrap:wrap;gap:8px 30px;">
-    <span>SOFTWARE ENGINEER</span>
-  </div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 30px;">
+<span>SOFTWARE ENGINEER</span>
+</div>
 
-  <div style="display:flex;flex-wrap:wrap;gap:8px 30px;">
-    <span class="live">JAVA FULL-STACK DEVELOPMENT</span>
-    <span class="live">CLOUD &amp; DEVOPS</span>
-  </div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 30px;">
+<span class="live">JAVA FULL-STACK DEVELOPMENT</span>
+<span class="live">CLOUD &amp; DEVOPS</span>
+</div>
 
-  <div>
-    <span>AVAILABLE FOR OPPORTUNITIES</span>
-  </div>
+<div>
+<span>AVAILABLE FOR OPPORTUNITIES</span>
+</div>
 </div>
 </div>
 
@@ -372,6 +370,25 @@ height="925">
 </div>
 </section>
 
+<!-- RECRUITMENT & SELECTION -->
+<div class="grp recruitment-grp">
+
+<section id="recruitment">
+<div class="w">
+
+<h2 class="s">Recruitment &amp; Selection</h2>
+
+<div class="ed rv">
+<div>
+<span class="m u">Campus Recruitment</span>
+<p class="campus-desc">Selected through the on-campus recruitment process for the Systems Engineer Trainee role at Infosys.</p>
+</div>
+</div>
+
+</div>
+</section>
+</div>
+
 <!-- EXPERIENCE AND BEYOND ENGINEERING -->
 <div class="grp">
 
@@ -493,7 +510,7 @@ Have an interesting problem? Let’s build something.
 
 <div>
 <span class="m u">Resume</span>
-<a class="lk" href="https://drive.google.com/file/d/1OPBGRKOk8BU-4imQFO3VueAgatMX8HKJ/view?usp=sharing" target="_blank" rel="noopener">View Resume (PDF)</a>
+<a class="lk" href="https://drive.google.com/file/d/1RFS7H_pThxdt1pe6dpwwQcBcjG4TRXl7/view?usp=drive_link" target="_blank" rel="noopener">View Resume (PDF)</a>
 </div></div>
 
 </div>
